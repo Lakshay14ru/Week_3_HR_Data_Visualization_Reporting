@@ -1,8 +1,8 @@
- <div align="center">
+﻿ <div align="center">
 
-# 📊 HR Data Visualization & Reporting
+# ðŸ“Š HR Data Visualization & Reporting
 
-### Interactive Dashboard · Data Storytelling · HR Analytics
+### Interactive Dashboard Â· Data Storytelling Â· HR Analytics
 
 Transforming HR data into meaningful visual insights through interactive dashboards, statistical summaries, and professional reporting.
 
@@ -17,13 +17,13 @@ Transforming HR data into meaningful visual insights through interactive dashboa
 
 <br>
 
-**Week 3 – HR Data Visualization & Reporting Project**
+**Week 3 â€“ HR Data Visualization & Reporting Project**
 
 </div>
 
 ---
 
-## 📖 Overview
+## ðŸ“– Overview
 
 **HR Data Visualization & Reporting** is a Python-based HR analytics project that transforms a cleaned employee dataset into meaningful visualizations, an interactive dashboard, and a comprehensive analytical report.
 
@@ -35,23 +35,23 @@ The project combines Python visualization libraries with Streamlit to help users
 
 ---
 
-## ✨ Key Highlights
+## âœ¨ Key Highlights
 
 | Feature | Description |
 |---|---|
-| 📂 **Dataset** | Analyzed 500 cleaned HR employee records |
-| 📊 **Interactive Dashboard** | Developed a Streamlit-based HR analytics dashboard |
-| 🎛️ **Dynamic Filters** | Department, Gender, and Education filters |
-| 📈 **Visualizations** | Created 9 professional static visualizations |
-| 👥 **Workforce Analysis** | Examined employee distribution across departments |
-| 📉 **Attrition Analysis** | Compared overall and department-wise attrition rates |
-| 💰 **Compensation Analysis** | Analyzed monthly income distributions and departmental differences |
-| 📋 **Statistical Summary** | Presented key workforce metrics and departmental summaries |
-| 📄 **Reporting** | Generated detailed Word and PDF project reports |
+| ðŸ“‚ **Dataset** | Analyzed 500 cleaned HR employee records |
+| ðŸ“Š **Interactive Dashboard** | Developed a Streamlit-based HR analytics dashboard |
+| ðŸŽ›ï¸ **Dynamic Filters** | Department, Gender, and Education filters |
+| ðŸ“ˆ **Visualizations** | Created 9 professional static visualizations |
+| ðŸ‘¥ **Workforce Analysis** | Examined employee distribution across departments |
+| ðŸ“‰ **Attrition Analysis** | Compared overall and department-wise attrition rates |
+| ðŸ’° **Compensation Analysis** | Analyzed monthly income distributions and departmental differences |
+| ðŸ“‹ **Statistical Summary** | Presented key workforce metrics and departmental summaries |
+| ðŸ“„ **Reporting** | Generated detailed Word and PDF project reports |
 
 ---
 
-## 🧭 Table of Contents
+## ðŸ§­ Table of Contents
 
 - [Project Objectives](#-project-objectives)
 - [Dashboard Features](#-dashboard-features)
@@ -72,7 +72,7 @@ The project combines Python visualization libraries with Streamlit to help users
 
 ---
 
-## 🎯 Project Objectives
+## ðŸŽ¯ Project Objectives
 
 The main objectives of this project are:
 
@@ -87,18 +87,18 @@ The main objectives of this project are:
 
 ---
 
-## 🚀 Dashboard Features
+## ðŸš€ Dashboard Features
 
 The project includes an interactive dashboard developed using **Streamlit and Plotly**.
 
-### 📊 Dashboard Preview
+### ðŸ“Š Dashboard Preview
 
 The dashboard provides a centralized view of important HR workforce metrics.
 
 ### Main Dashboard Sections
 
 <details open>
-<summary><strong>📌 1. Workforce Overview</strong></summary>
+<summary><strong>ðŸ“Œ 1. Workforce Overview</strong></summary>
 
 Displays important HR performance indicators:
 
@@ -110,7 +110,7 @@ Displays important HR performance indicators:
 </details>
 
 <details>
-<summary><strong>👥 2. Workforce Composition</strong></summary>
+<summary><strong>ðŸ‘¥ 2. Workforce Composition</strong></summary>
 
 Explores workforce distribution through:
 
@@ -121,7 +121,7 @@ Explores workforce distribution through:
 </details>
 
 <details>
-<summary><strong>📉 3. Employee Attrition Analysis</strong></summary>
+<summary><strong>ðŸ“‰ 3. Employee Attrition Analysis</strong></summary>
 
 Examines employee attrition patterns:
 
@@ -132,7 +132,7 @@ Examines employee attrition patterns:
 </details>
 
 <details>
-<summary><strong>📅 4. Age and Experience Analysis</strong></summary>
+<summary><strong>ðŸ“… 4. Age and Experience Analysis</strong></summary>
 
 Provides insights into:
 
@@ -143,7 +143,7 @@ Provides insights into:
 </details>
 
 <details>
-<summary><strong>💰 5. Compensation Analysis</strong></summary>
+<summary><strong>ðŸ’° 5. Compensation Analysis</strong></summary>
 
 Analyzes monthly income through:
 
@@ -154,7 +154,7 @@ Analyzes monthly income through:
 </details>
 
 <details>
-<summary><strong>⭐ 6. Performance and Job Satisfaction</strong></summary>
+<summary><strong>â­ 6. Performance and Job Satisfaction</strong></summary>
 
 Explores:
 
@@ -165,7 +165,7 @@ Explores:
 </details>
 
 <details>
-<summary><strong>📋 7. Department Summary</strong></summary>
+<summary><strong>ðŸ“‹ 7. Department Summary</strong></summary>
 
 Provides a consolidated departmental summary containing:
 
@@ -178,13 +178,13 @@ Provides a consolidated departmental summary containing:
 </details>
 
 <details>
-<summary><strong>📥 8. Filtered Dataset Download</strong></summary>
+<summary><strong>ðŸ“¥ 8. Filtered Dataset Download</strong></summary>
 
 Users can apply dashboard filters and download the corresponding filtered HR dataset in CSV format.
 
 </details>
 
-### 🎛️ Interactive Filters
+### ðŸŽ›ï¸ Interactive Filters
 
 The dashboard supports three dynamic filters:
 
@@ -196,42 +196,42 @@ These filters allow users to explore workforce metrics across selected employee 
 
 ---
 
-## ⚙️ Project Workflow
+## âš™ï¸ Project Workflow
 
 The project follows a structured visualization and reporting workflow:
 
 ```text
         Cleaned HR Dataset
-                │
-                ▼
+                â”‚
+                â–¼
         Dataset Preparation
-                │
-                ▼
+                â”‚
+                â–¼
        Exploratory Data Review
-                │
-                ▼
+                â”‚
+                â–¼
        Interactive Dashboard
-                │
-                ▼
+                â”‚
+                â–¼
        Static Visualizations
-                │
-                ▼
+                â”‚
+                â–¼
        HR Metrics & Analysis
-                │
-                ▼
+                â”‚
+                â–¼
         Key Insights
-                │
-                ▼
+                â”‚
+                â–¼
        HR Recommendations
-                │
-                ▼
+                â”‚
+                â–¼
        Final Project Report
           (Word & PDF)
 ```
 
 ---
 
-## 📊 Key HR Metrics
+## ðŸ“Š Key HR Metrics
 
 The cleaned dataset contains 500 employee records.
 
@@ -240,7 +240,7 @@ The cleaned dataset contains 500 employee records.
 | Total Employees | 500 |
 | Total Departments | 6 |
 | Average Employee Age | 40.83 years |
-| Average Monthly Income | ₹83,908.99 |
+| Average Monthly Income | â‚¹83,908.99 |
 | Average Years at Company | 4.01 years |
 | Average Performance Rating | 3.16 |
 | Average Job Satisfaction | 3.06 |
@@ -256,7 +256,7 @@ The cleaned dataset contains 500 employee records.
 
 ---
 
-## 📈 Data Visualizations
+## ðŸ“ˆ Data Visualizations
 
 Nine visualizations were generated using Matplotlib and Seaborn.
 
@@ -316,7 +316,7 @@ Displays employee job satisfaction rating patterns.
 
 ---
 
-## 🏢 Department-wise Analysis
+## ðŸ¢ Department-wise Analysis
 
 The dataset contains six departments with the following employee distribution:
 
@@ -347,7 +347,7 @@ These differences identify areas for further investigation; they do not establis
 
 ---
 
-## 🛠 Technology Stack
+## ðŸ›  Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -363,47 +363,47 @@ These differences identify areas for further investigation; they do not establis
 
 ---
 
-## 📂 Project Structure
+## ðŸ“‚ Project Structure
 
 ```text
 Week_3_HR_Data_Visualization_Reporting/
-│
-├── 📁 assets/
-│
-├── 📁 dashboard/
-│   └── app.py
-│
-├── 📁 dataset/
-│   └── cleaned_hr_dataset.csv
-│
-├── 📁 visualizations/
-│   ├── create_visualizations.py
-│   │
-│   └── 📁 charts/
-│       ├── 01_department_distribution.png
-│       ├── 02_attrition_distribution.png
-│       ├── 03_department_attrition_rate.png
-│       ├── 04_age_distribution.png
-│       ├── 05_monthly_income_distribution.png
-│       ├── 06_income_by_department.png
-│       ├── 07_tenure_distribution.png
-│       ├── 08_performance_rating.png
-│       ├── 09_job_satisfaction.png
-│       └── department_attrition_summary.csv
-│
-├── 📁 reports/
-│   ├── generate_report.py
-│   ├── Week_3_HR_Data_Visualization_and_Reporting.docx
-│   └── Week_3_HR_Data_Visualization_and_Reporting.pdf
-│
-├── .gitignore
-├── requirements.txt
-└── README.md
+â”‚
+â”œâ”€â”€ ðŸ“ assets/
+â”‚
+â”œâ”€â”€ ðŸ“ dashboard/
+â”‚   â””â”€â”€ app.py
+â”‚
+â”œâ”€â”€ ðŸ“ dataset/
+â”‚   â””â”€â”€ cleaned_hr_dataset.csv
+â”‚
+â”œâ”€â”€ ðŸ“ visualizations/
+â”‚   â”œâ”€â”€ create_visualizations.py
+â”‚   â”‚
+â”‚   â””â”€â”€ ðŸ“ charts/
+â”‚       â”œâ”€â”€ 01_department_distribution.png
+â”‚       â”œâ”€â”€ 02_attrition_distribution.png
+â”‚       â”œâ”€â”€ 03_department_attrition_rate.png
+â”‚       â”œâ”€â”€ 04_age_distribution.png
+â”‚       â”œâ”€â”€ 05_monthly_income_distribution.png
+â”‚       â”œâ”€â”€ 06_income_by_department.png
+â”‚       â”œâ”€â”€ 07_tenure_distribution.png
+â”‚       â”œâ”€â”€ 08_performance_rating.png
+â”‚       â”œâ”€â”€ 09_job_satisfaction.png
+â”‚       â””â”€â”€ department_attrition_summary.csv
+â”‚
+â”œâ”€â”€ ðŸ“ reports/
+â”‚   â”œâ”€â”€ generate_report.py
+â”‚   â”œâ”€â”€ Week_3_HR_Data_Visualization_and_Reporting.docx
+â”‚   â””â”€â”€ Week_3_HR_Data_Visualization_and_Reporting.pdf
+â”‚
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ requirements.txt
+â””â”€â”€ README.md
 ```
 
 ---
 
-## 🏁 Getting Started
+## ðŸ Getting Started
 
 ### Prerequisites
 
@@ -414,7 +414,7 @@ Week_3_HR_Data_Visualization_Reporting/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Lakshay14ru/Week_3_HR_Data_Visualization_Reporting.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -445,11 +445,11 @@ python -m pip install -r requirements.txt
 
 ---
 
-## ▶️ How to Run the Project
+## â–¶ï¸ How to Run the Project
 
 Execute the following commands from the project root directory.
 
-### Step 1 – Launch the Interactive Dashboard
+### Step 1 â€“ Launch the Interactive Dashboard
 
 ```bash
 python -m streamlit run dashboard/app.py
@@ -457,7 +457,7 @@ python -m streamlit run dashboard/app.py
 
 The dashboard will open in your default web browser.
 
-### Step 2 – Generate Static Visualizations
+### Step 2 â€“ Generate Static Visualizations
 
 ```bash
 python visualizations/create_visualizations.py
@@ -469,7 +469,7 @@ The nine visualizations will be saved inside:
 visualizations/charts/
 ```
 
-### Step 3 – Generate the Word Report
+### Step 3 â€“ Generate the Word Report
 
 ```bash
 python reports/generate_report.py
@@ -481,11 +481,11 @@ The generated Word report will be saved inside:
 reports/
 ```
 
-**Note:** The PDF report is exported separately from Microsoft Word using Save As → PDF.
+**Note:** The PDF report is exported separately from Microsoft Word using Save As â†’ PDF.
 
 ---
 
-## 📄 Project Reports
+## ðŸ“„ Project Reports
 
 The project includes a detailed report in two formats:
 
@@ -506,7 +506,7 @@ The report covers:
 
 ---
 
-## 🔍 Key Insights
+## ðŸ” Key Insights
 
 The analysis highlights the following observations:
 
@@ -514,7 +514,7 @@ The analysis highlights the following observations:
 - IT has the highest observed departmental attrition rate at 55.67%.
 - Marketing has the lowest observed departmental attrition rate at 41.18%.
 - Overall recorded attrition is 49.60%.
-- Average monthly income is ₹83,908.99.
+- Average monthly income is â‚¹83,908.99.
 - Average employee age is 40.83 years.
 - Average recorded tenure is 4.01 years.
 
@@ -522,7 +522,7 @@ These findings provide an exploratory overview of the simulated workforce and ca
 
 ---
 
-## ⚠️ Limitations
+## âš ï¸ Limitations
 
 - The dataset is simulated and does not represent actual organizational employees.
 - The analysis is descriptive and does not establish causal relationships.
@@ -533,7 +533,7 @@ These findings provide an exploratory overview of the simulated workforce and ca
 
 ---
 
-## 🔮 Future Scope
+## ðŸ”® Future Scope
 
 Potential improvements for this project include:
 
@@ -547,7 +547,7 @@ Potential improvements for this project include:
 
 ---
 
-## 📌 Dataset Disclaimer
+## ðŸ“Œ Dataset Disclaimer
 
 This project uses simulated HR employee data prepared for educational and analytical purposes.
 
@@ -557,20 +557,21 @@ All observations and recommendations are based exclusively on the prepared datas
 
 ---
 
-## 👨‍💻 Developer
+## ðŸ‘¨â€ðŸ’» Developer
 
 <div align="center">
 
 ### Lakshay Kundariya
 
-**BCA – Data Science**
+**BCA â€“ Data Science**
 
 Apex University, Jaipur
 
 <br>
 
-**Week 3 – HR Data Visualization & Reporting Project**
+**Week 3 â€“ HR Data Visualization & Reporting Project**
 
-⭐ If you find this project useful, consider giving the repository a star!
+â­ If you find this project useful, consider giving the repository a star!
 
 </div>
+
